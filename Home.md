@@ -33,3 +33,5 @@ After users authenticate with Google, you can access certain user information wi
 8. Finally, we add a button to the `login.blade.php` like so:
 
 ![image](https://github.com/Ignacio-amat/security_assignment/assets/112752484/8cefa6e7-1f9e-439b-827a-67e84abe268e)
+
+#### There it is, Google login should now be working.
